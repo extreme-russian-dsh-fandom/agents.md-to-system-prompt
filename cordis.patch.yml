@@ -1,0 +1,8 @@
+- insert:
+    - id: agents-md-system-prompt
+      name: '@local/dsh-agents-md-system-prompt'
+      config:
+        order: 100
+        maxBytes: 65536
+        includeUserGlobal: true
+        includeProject: true

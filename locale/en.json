@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AGENTS.md in the system prompt",
+    "description": "Puts the AGENTS.md instruction chain into every request's system prompt and registers a companion skill.",
+    "detail": "docs/DETAIL.md"
+  }
+}
